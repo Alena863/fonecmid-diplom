@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf16169f-ca0c-466c-a4d8-21941d7d3d0a">
+  <name>ВКМ_СозданиеАктовАвт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание актов автоматом</value>
+  </synonym>
+</mdclass:Role>
