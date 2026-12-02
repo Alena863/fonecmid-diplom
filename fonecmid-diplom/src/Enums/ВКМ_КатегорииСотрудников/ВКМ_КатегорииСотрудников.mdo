@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f81d67a-4b1b-4a69-beeb-0f9208ce322e">
+  <producedTypes>
+    <refType typeId="45b95714-dbce-43d5-92e9-ce27ab74cc8a" valueTypeId="8ddf66ef-81fd-4eb4-96ff-0c291007be6b"/>
+    <listType typeId="6c02fd98-d638-4898-a61c-855649a4e5f1" valueTypeId="660855fd-9738-46ed-af55-15d25cad2a15"/>
+    <managerType typeId="30c4a48d-c518-435a-ae32-e52fd5a3a36b" valueTypeId="33ab26e5-00b3-49c8-918b-5dfcea384e72"/>
+  </producedTypes>
+  <name>ВКМ_КатегорииСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории сотрудников</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="89fe71ba-c7aa-43c9-b16c-43546f123b53">
+    <name>Специалист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Специалист</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="59c34bd3-6885-42cd-b27d-fc9fdb2c016a">
+    <name>АдминистратитвныйПерсонал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратитвный персонал</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
