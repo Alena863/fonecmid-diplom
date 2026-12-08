@@ -32,4 +32,5 @@
   <content>Document.ВКМ_НачислениеЗаработнойПлаты</content>
   <content>Document.ВКМ_НачислениеФиксированнойПремии</content>
   <content>Document.ВКМ_ВыплатаЗарплаты</content>
+  <content>Document.ГрафикОтпусков</content>
 </mdclass:Subsystem>
