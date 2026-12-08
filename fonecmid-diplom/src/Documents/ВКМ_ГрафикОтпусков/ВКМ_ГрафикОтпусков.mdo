@@ -7,13 +7,13 @@
     <listType typeId="002ace0f-4922-4af1-ae86-ae624a91de6c" valueTypeId="9b80046b-ac4e-482b-a975-3db96c34635e"/>
     <managerType typeId="d1b44afb-3abe-4409-bc70-dfbe2131451a" valueTypeId="4b42746d-e674-4c4c-a05e-b1490fb5b85c"/>
   </producedTypes>
-  <name>ГрафикОтпусков</name>
+  <name>ВКМ_ГрафикОтпусков</name>
   <synonym>
     <key>ru</key>
     <value>График отпусков</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Document.ГрафикОтпусков.StandardAttribute.Number</inputByString>
+  <inputByString>Document.ВКМ_ГрафикОтпусков.StandardAttribute.Number</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
@@ -27,7 +27,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
-  <defaultObjectForm>Document.ГрафикОтпусков.Form.ФормаДокумента</defaultObjectForm>
+  <defaultObjectForm>Document.ВКМ_ГрафикОтпусков.Form.ФормаДокумента</defaultObjectForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="a8631b3e-be85-4f42-9789-26bf8e89fb7e">
