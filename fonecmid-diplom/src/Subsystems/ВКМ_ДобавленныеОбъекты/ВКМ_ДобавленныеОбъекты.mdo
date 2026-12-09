@@ -36,4 +36,10 @@
   <content>Role.ВКМ_ДобавлениеИзменениеРасчетЗарплатыИКадры</content>
   <content>Report.ВКМ_ВыработкаСпециалистов</content>
   <content>Report.ВКМ_АнализВыставленныхАктов</content>
+  <content>Constant.ВКМ_НоменклатураРаботыСпециалиста</content>
+  <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
+  <content>AccumulationRegister.ВКМ_ЗапланированныеОтпуска</content>
+  <content>Role.ВКМ_ОтчетПоАнализуВыставленныхАктов</content>
+  <content>Role.ВКМ_ОтчетВыработкаСпециалистов</content>
+  <content>Role.ВКМ_ОтчетПоОтпускамИВыплатам</content>
 </mdclass:Subsystem>
