@@ -71,12 +71,12 @@
       <type>
         <types>String</types>
         <stringQualifiers>
-          <length>150</length>
+          <length>200</length>
         </stringQualifiers>
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
-      <fillValue xsi:type="core:StringValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
   </tabularSections>
   <forms uuid="52f8bd06-7f9e-4a0f-97b9-cd86dc1ada23">

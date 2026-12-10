@@ -42,4 +42,5 @@
   <content>Role.ВКМ_ОтчетПоАнализуВыставленныхАктов</content>
   <content>Role.ВКМ_ОтчетВыработкаСпециалистов</content>
   <content>Role.ВКМ_ОтчетПоОтпускамИВыплатам</content>
+  <content>AccumulationRegister.ВКМ_ВыставленныеАкты</content>
 </mdclass:Subsystem>

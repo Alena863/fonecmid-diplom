@@ -52,7 +52,7 @@
   </items>
   <items xsi:type="form:Table">
     <name>ДоговорыИРеализации</name>
-    <id>31</id>
+    <id>56</id>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
@@ -64,7 +64,7 @@
     <titleLocation>None</titleLocation>
     <items xsi:type="form:FormField">
       <name>ДоговорыИРеализацииНомерСтроки</name>
-      <id>44</id>
+      <id>69</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -75,7 +75,7 @@
       </dataPath>
       <extendedTooltip>
         <name>ДоговорыИРеализацииНомерСтрокиРасширеннаяПодсказка</name>
-        <id>46</id>
+        <id>71</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -85,7 +85,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииНомерСтрокиКонтекстноеМеню</name>
-        <id>45</id>
+        <id>70</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -104,7 +104,7 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ДоговорыИРеализацииДоговор</name>
-      <id>47</id>
+      <id>72</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -115,7 +115,7 @@
       </dataPath>
       <extendedTooltip>
         <name>ДоговорыИРеализацииДоговорРасширеннаяПодсказка</name>
-        <id>49</id>
+        <id>74</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -125,7 +125,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииДоговорКонтекстноеМеню</name>
-        <id>48</id>
+        <id>73</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -144,7 +144,7 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ДоговорыИРеализацииРеализация</name>
-      <id>50</id>
+      <id>75</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -155,7 +155,7 @@
       </dataPath>
       <extendedTooltip>
         <name>ДоговорыИРеализацииРеализацияРасширеннаяПодсказка</name>
-        <id>52</id>
+        <id>77</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -165,7 +165,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииРеализацияКонтекстноеМеню</name>
-        <id>51</id>
+        <id>76</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -177,8 +177,6 @@
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
-        <choiceButton>true</choiceButton>
-        <openButton>true</openButton>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
@@ -186,7 +184,7 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ДоговорыИРеализацииКомментарий</name>
-      <id>53</id>
+      <id>81</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -197,7 +195,7 @@
       </dataPath>
       <extendedTooltip>
         <name>ДоговорыИРеализацииКомментарийРасширеннаяПодсказка</name>
-        <id>55</id>
+        <id>83</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -207,7 +205,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииКомментарийКонтекстноеМеню</name>
-        <id>54</id>
+        <id>82</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -224,19 +222,18 @@
         <textEdit>true</textEdit>
       </extInfo>
     </items>
-    <commandBarLocation>None</commandBarLocation>
     <autoCommandBar>
       <name>ДоговорыИРеализацииКоманднаяПанель</name>
-      <id>32</id>
+      <id>57</id>
       <horizontalAlign>Left</horizontalAlign>
       <autoFill>true</autoFill>
     </autoCommandBar>
     <searchStringAddition>
       <name>ДоговорыИРеализацииСтрокаПоиска</name>
-      <id>35</id>
+      <id>60</id>
       <extendedTooltip>
         <name>ДоговорыИРеализацииСтрокаПоискаРасширеннаяПодсказка</name>
-        <id>37</id>
+        <id>62</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -246,7 +243,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииСтрокаПоискаКонтекстноеМеню</name>
-        <id>36</id>
+        <id>61</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <source>ДоговорыИРеализации</source>
@@ -256,10 +253,10 @@
     </searchStringAddition>
     <viewStatusAddition>
       <name>ДоговорыИРеализацииСостояниеПросмотра</name>
-      <id>41</id>
+      <id>66</id>
       <extendedTooltip>
         <name>ДоговорыИРеализацииСостояниеПросмотраРасширеннаяПодсказка</name>
-        <id>43</id>
+        <id>68</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -269,7 +266,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииСостояниеПросмотраКонтекстноеМеню</name>
-        <id>42</id>
+        <id>67</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>ViewStatusAddition</type>
@@ -280,10 +277,10 @@
     </viewStatusAddition>
     <searchControlAddition>
       <name>ДоговорыИРеализацииУправлениеПоиском</name>
-      <id>38</id>
+      <id>63</id>
       <extendedTooltip>
         <name>ДоговорыИРеализацииУправлениеПоискомРасширеннаяПодсказка</name>
-        <id>40</id>
+        <id>65</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -293,7 +290,7 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДоговорыИРеализацииУправлениеПоискомКонтекстноеМеню</name>
-        <id>39</id>
+        <id>64</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>SearchControlAddition</type>
@@ -304,7 +301,7 @@
     </searchControlAddition>
     <extendedTooltip>
       <name>ДоговорыИРеализацииРасширеннаяПодсказка</name>
-      <id>34</id>
+      <id>59</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -314,7 +311,7 @@
     </extendedTooltip>
     <contextMenu>
       <name>ДоговорыИРеализацииКонтекстноеМеню</name>
-      <id>33</id>
+      <id>58</id>
       <autoFill>true</autoFill>
     </contextMenu>
     <changeRowSet>true</changeRowSet>
