@@ -202,6 +202,15 @@
     </edit>
     <extInfo xsi:type="form:GanttChartExtInfo"/>
   </attributes>
+  <parameters>
+    <name>АдресДанных</name>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </valueType>
+  </parameters>
   <commandInterface>
     <navigationPanel/>
     <commandBar/>

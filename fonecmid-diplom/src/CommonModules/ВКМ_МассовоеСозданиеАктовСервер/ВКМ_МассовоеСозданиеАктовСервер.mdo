@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="386c3183-7417-4a8d-b7b6-179726b5beb5">
-  <name>ВКМ_МассовоеСозданиеАктов</name>
+  <name>ВКМ_МассовоеСозданиеАктовСервер</name>
   <synonym>
     <key>ru</key>
     <value>Массовое создание актов</value>
   </synonym>
   <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
 </mdclass:CommonModule>
