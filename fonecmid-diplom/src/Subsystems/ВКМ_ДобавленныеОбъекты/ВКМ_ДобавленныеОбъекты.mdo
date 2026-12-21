@@ -43,4 +43,5 @@
   <content>Role.ВКМ_ОтчетВыработкаСпециалистов</content>
   <content>Role.ВКМ_ОтчетПоОтпускамИВыплатам</content>
   <content>AccumulationRegister.ВКМ_ВыставленныеАкты</content>
+  <content>Role.ВКМ_ПланированиеОбслуживанияКлиентов</content>
 </mdclass:Subsystem>

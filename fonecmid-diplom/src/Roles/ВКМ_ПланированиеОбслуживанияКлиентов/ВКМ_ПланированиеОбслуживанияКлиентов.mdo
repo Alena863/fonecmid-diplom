@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f5ec0d28-5b30-47f0-97f8-c262e98ab358">
+  <name>ВКМ_ПланированиеОбслуживанияКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Планирование обслуживания клиентов</value>
+  </synonym>
+</mdclass:Role>

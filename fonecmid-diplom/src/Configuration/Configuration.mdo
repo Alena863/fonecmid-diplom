@@ -632,6 +632,7 @@
   <roles>Role.ВКМ_ОтчетПоАнализуВыставленныхАктов</roles>
   <roles>Role.ВКМ_ОтчетВыработкаСпециалистов</roles>
   <roles>Role.ВКМ_ОтчетПоОтпускамИВыплатам</roles>
+  <roles>Role.ВКМ_ПланированиеОбслуживанияКлиентов</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>
